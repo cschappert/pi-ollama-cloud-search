@@ -1,9 +1,12 @@
 {
-  "name": "@ollama/pi-web-search",
-  "version": "0.0.5",
-  "description": "Web search and fetch tools for Pi agent - uses Ollama's web search and fetch APIs",
+  "name": "pi-ollama-cloud-search",
+  "version": "0.1.0",
+  "description": "Ollama Cloud web search and fetch tools for Pi, no local daemon required. Fork of @ollama/pi-web-search 0.0.5.",
   "main": "./index.ts",
   "author": "Ollama",
+  "contributors": [
+    "Christopher Schappert"
+  ],
   "license": "MIT",
   "files": [
     "index.ts",
